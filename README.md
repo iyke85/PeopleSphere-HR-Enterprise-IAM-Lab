@@ -1,6 +1,6 @@
 # PeopleSphere HR | Enterprise IAM Lab
 
-<img src="peoplesphere-logo.png" alt="PeopleSphere HR logo" width="160">
+<img src="https://www.image2url.com/r2/default/images/1796936611473-f028fd6c-38dd-4cf5-91d5-126e47ef62cd.png" alt="image" />
 
 **Author:** Ikechukwu Alexander Onwuanaibe  
 **Focus:** Hybrid identity, automated lifecycle management, and access governance
