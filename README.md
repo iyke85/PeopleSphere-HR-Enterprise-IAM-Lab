@@ -23,6 +23,10 @@ I built PeopleSphere HR as a custom HR application and authoritative source for 
 
 The application runs locally on Node.js. Entra ID authenticates HR users, while a separate certificate-authenticated application identity submits employee lifecycle events. The provisioning agent writes to AD, and Entra Connect synchronizes directory changes to the cloud.
 
+## PeopleSphere HR Dashboard
+
+![PeopleSphere HR Dashboard](DASHBOARD.webp)
+
 ## Technologies
 
 - Microsoft Entra ID, OIDC, app registrations and enterprise applications
