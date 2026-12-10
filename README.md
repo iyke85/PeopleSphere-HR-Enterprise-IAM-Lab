@@ -43,6 +43,8 @@ The application runs locally on Node.js. Entra ID authenticates HR users, while 
 | Mover | Update title or department | Update mapped attributes in AD and Entra ID |
 | Leaver | Terminate employee | Submit inactive status for account disablement according to provisioning mappings |
 
+<img src="https://www.image2url.com/r2/default/images/1796936908068-bac5ba54-2d7c-436d-b477-a2d1360ed6c5.png" alt="image" />
+
 Stable employee identifiers correlate lifecycle events with the same identity. Dry-run mode generates simulated events without sending them to Graph. Live mode uses the configured provisioning endpoint and certificate. HTTP 202 indicates acceptance, not completed provisioning; downstream logs and directory records must be checked.
 
 ## Role-based access control
