@@ -25,7 +25,7 @@ The application runs locally on Node.js. Entra ID authenticates HR users, while 
 
 ## PeopleSphere HR Dashboard
 
-![PeopleSphere HR Dashboard](DASHBOARD.webp)
+![<img src="https://www.image2url.com/r2/default/images/1796935393027-d1018757-ab9f-4608-ac2e-50c24cdaab6e.png" alt="image" />)
 
 ## Technologies
 
